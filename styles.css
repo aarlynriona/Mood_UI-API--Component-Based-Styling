@@ -1,0 +1,47 @@
+
+.mood-body {
+    background-color: #f0f2f5;
+    transition: background 1.2s ease;
+}
+
+.main-header {
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+    padding: 120px 0 160px;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    margin-bottom: -60px;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.mood-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+
+.happy:hover .progress-bar { background-color: #ffc107 !important; }
+.sad:hover .progress-bar { background-color: #0d6efd !important; }
+.chill:hover .progress-bar { background-color: #198754 !important; }
+
+
+input.is-invalid, select.is-invalid, textarea.is-invalid {
+    border-color: #dc3545;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.2);
+}
+body {
+   
+    transition: background-color 1.5s cubic-bezier(0.4, 0, 0.2, 1), 
+                background-image 1.5s ease-in-out;
+    background-attachment: fixed;
+}
+
+.glow-orb {
+  
+    transition: background 2s ease-in-out, filter 2s ease-in-out;
+}
